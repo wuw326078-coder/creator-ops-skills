@@ -37,13 +37,13 @@ cp -r skills/hd-promo-poster-kit ~/.gemini/config/skills/
 
 ---
 
-## Roadmap & Pro Studio Bundle
+## Roadmap
 
-We continuously package battle-tested creator & e-commerce automation skills from real production workflows into this repo.
-- Need a **Visual Web Studio UI + AI Voiceover Dubbing + Commercial Templates** for short-drama localization? Check out **[DramaSub Studio Pro](https://YOUR_GITHUB_USERNAME.github.io/dramasub/)**.
+We continuously package battle-tested creator & automation skills from real production workflows into this MIT open-source repository.
+- Looking for the companion local vertical video translator CLI? Check out **[dramasub](https://github.com/YOUR_GITHUB_USERNAME/dramasub)** (100% free & MIT).
 
 ---
 
 ## License
 
-MIT © 2026 **Hazelhollow Labs (HAZELHOLLOW REUTERSKIOLD LLC)**.
+MIT © 2026 **Hazelhollow Labs**.
