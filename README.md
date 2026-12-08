@@ -10,7 +10,7 @@ Production-tested, zero-bloat **Agent Skills** (`SKILL.md` + runnable scripts) f
 
 | Skill | What It Automates | Key Script / Engine |
 |---|---|---|
-| [`short-drama-localizer`](skills/short-drama-localizer/SKILL.md) | Local Whisper ASR + translation + soft Gaussian blur mask over hardcoded subtitles + 9:16 ASS caption burn-in & lossless episode stitching | Powered by [`dramasub`](https://github.com/YOUR_GITHUB_USERNAME/dramasub) |
+| [`short-drama-localizer`](skills/short-drama-localizer/SKILL.md) | Local Whisper ASR + translation + soft Gaussian blur mask over hardcoded subtitles + 9:16 ASS caption burn-in & lossless episode stitching | Powered by [`dramasub`](https://github.com/wuw326078-coder/dramasub) |
 | [`hd-promo-poster-kit`](skills/hd-promo-poster-kit/SKILL.md) | Renders crisp `1000×1000` product covers, `1080×1350` social feed posters, and `1200×900` banners from JSON via headless Chromium — zero Figma/Canva needed | [`scripts/render_poster.py`](skills/hd-promo-poster-kit/scripts/render_poster.py) |
 | [`social-copy-compliance-guard`](skills/social-copy-compliance-guard/SKILL.md) | Pre-publish safety linter: enforces marketplace title length caps, flags risky guarantee/absolute claims & off-platform diversion bait, and validates quiet-hours schedules | [`scripts/lint_copy.py`](skills/social-copy-compliance-guard/scripts/lint_copy.py) |
 
@@ -20,7 +20,7 @@ Production-tested, zero-bloat **Agent Skills** (`SKILL.md` + runnable scripts) f
 
 ### Install into Antigravity (`~/.gemini/config/skills/`)
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/creator-ops-skills.git
+git clone https://github.com/wuw326078-coder/creator-ops-skills.git
 cd creator-ops-skills
 ./install.sh antigravity
 ```
@@ -40,7 +40,7 @@ cp -r skills/hd-promo-poster-kit ~/.gemini/config/skills/
 ## Roadmap
 
 We continuously package battle-tested creator & automation skills from real production workflows into this MIT open-source repository.
-- Looking for the companion local vertical video translator CLI? Check out **[dramasub](https://github.com/YOUR_GITHUB_USERNAME/dramasub)** (100% free & MIT).
+- Looking for the companion local vertical video translator CLI? Check out **[dramasub](https://github.com/wuw326078-coder/dramasub)** (100% free & MIT).
 
 ---
 

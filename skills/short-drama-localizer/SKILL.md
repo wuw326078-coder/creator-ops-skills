@@ -9,7 +9,7 @@ description: Localize vertical short dramas and 9:16 social clips locally (Whisp
 Install the companion MIT open-source CLI (`dramasub`):
 
 ```bash
-pip install git+https://github.com/YOUR_GITHUB_USERNAME/dramasub.git
+pip install git+https://github.com/wuw326078-coder/dramasub.git
 dramasub doctor
 ```
 
